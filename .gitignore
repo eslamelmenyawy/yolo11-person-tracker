@@ -1,0 +1,22 @@
+# Model weights (auto-downloaded by Ultralytics on first run)
+*.pt
+
+# Videos / media
+*.mp4
+*.avi
+*.mov
+*.mkv
+!samples/*.gif
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
