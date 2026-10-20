@@ -30,14 +30,6 @@ Tracking is handled by Ultralytics' built-in tracker (ByteTrack by default), so 
 - **GPU-aware** — runs on CUDA automatically when available, falls back to CPU.
 - **Headless or windowed** — optional live preview with `--show`; otherwise runs preview-free for servers.
 
-## Demo
-
-> Add a sample GIF or screenshot here, e.g. `samples/demo.gif`, so the result is visible at a glance.
-
-```
-samples/demo.gif
-```
-
 ## Installation
 
 ```bash
@@ -113,7 +105,7 @@ Released under the [MIT License](LICENSE).
 ---
 
 <div align="center">
-  Built by <b>Islam Ahmed</b> ·
+  Built by <b>Sam (Islam) Elmenyawy</b> · AI/ML Engineer, Computer Vision ·
   <a href="https://www.linkedin.com/in/islam-ahmed-00188015a/">LinkedIn</a> ·
   <a href="https://github.com/eslamelmenyawy">GitHub</a>
 </div>
